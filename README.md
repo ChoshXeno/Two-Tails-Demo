@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- HERO_BANNER: Insert docs/images/banner.png with alt text describing the two animals and their environment. -->
-*Game banner coming soon.*
+<img src="media/branding/hero-banner.png" alt="Illustrated Two Tails banner with the six animals beside a woodland river" width="100%">
 
 # Two Tails
 
@@ -14,7 +13,7 @@ A 3D cooperative puzzle adventure about two animals searching for their friends 
 ![Universal Render Pipeline](https://img.shields.io/badge/Rendering-URP-266A58)
 ![Netcode for GameObjects](https://img.shields.io/badge/Multiplayer-Netcode%20for%20GameObjects-17436B)
 
-[Download & Play](#download--play) · [Demo](#gameplay-demo) · [Animals](#meet-the-animals) · [Architecture](#technical-architecture) · [Setup](#getting-started) · [Controls](#controls)
+[Watch Gameplay Demo](#gameplay-demo) · [Download Windows Alpha](#download--play) · [Explore Technical Architecture](#technical-architecture) · [View Engineering Documentation](source-examples/README.md)
 
 </div>
 
@@ -31,11 +30,11 @@ The Alpha 1.1 ZIP passed an integrity check and a Windows startup smoke test. Fu
 
 ## Gameplay Demo
 
-**Gameplay video and clickable thumbnail coming soon.**
-[See Download & Play](#download--play) for the current build status.
+<p align="center">
+  <a href="https://youtu.be/tZt4ZbduH2c"><img src="https://i.ytimg.com/vi/tZt4ZbduH2c/maxresdefault.jpg" alt="Watch the official Two Tails gameplay demo on YouTube" width="800"></a>
+</p>
 
-<!-- GAMEPLAY_DEMO_URL: Add a text link to the supplied demo video. -->
-<!-- DEMO_THUMBNAIL: Link docs/images/demo-thumbnail.jpg to the same video. Alt text: Watch two players cooperate in Two Tails. -->
+<p align="center"><a href="https://youtu.be/tZt4ZbduH2c">Watch the gameplay demo on YouTube</a></p>
 
 ## About the Game
 
@@ -71,48 +70,61 @@ The current alpha focuses on Night Forest and the Animal Sanctuary, forming the 
 
 Every animal contributes a different strength to the team. Abilities draw on recognizable animal characteristics, with stylized gameplay adaptations rather than strict biological simulation. This makes each character both a cooperative puzzle-solving role and an opportunity to learn about wildlife.
 
-| Animal | Introduction | Unique abilities | Where to play |
-| --- | --- | --- | --- |
-| **Fox** | The team's guide, able to reveal paths and landmarks that others cannot easily see. | Night vision and Fox Signal in Level 1; shares spatial information with a partner. Inspired by the fox’s sensory adaptations. | Level 1: Night Forest; Sanctuary |
-| **Monkey** | An agile explorer who reaches elevated routes and operates mechanisms from otherwise inaccessible places. | Vine-wall climbing, rope climbing and swinging on authored traversal routes. | Level 1: Night Forest; Sanctuary |
-| **Beaver** | A resourceful builder who reshapes the environment to help the team move forward. | Collects wood, builds and reclaims dam pieces, changes water levels and affects the raft. | Sanctuary; Level 2: Riverside (In progress) |
-| **Otter** | A water-loving explorer who brings mobility to flooded environments. | Swimming, diving and surfacing in configured water; inspired by aquatic adaptations. | Sanctuary; appears as a rescue character in Level 1; Level 2: Riverside (In progress) |
-| **Elephant** | A powerful teammate who can overcome obstacles that smaller animals cannot move. | Heavy interactions and contextual Strike, including the mine barricade. Earlier heavy-block gap courses are prototypes. | Sanctuary; Level 3: Human Habitat (In progress) |
-| **Rabbit** | A small, nimble explorer who can reach places larger animals cannot enter. | Double jump (a stylized interpretation of agility) and a smaller collision profile for low passages, including the mine entrance opening. | Sanctuary; Level 3: Human Habitat (In progress) |
+*Character concept and multiview reference artwork.*
+
+| Fox | Monkey |
+| --- | --- |
+| <img src="media/characters/fox.png" alt="Fox character concept sheet with front, side and back views" width="360"><br>The team's guide, able to reveal paths and landmarks that others cannot easily see.<br><br>**Abilities** — Night vision and Fox Signal in Level 1; shares spatial information with a partner. Inspired by the fox’s sensory adaptations.<br><br>**Where to play** — Level 1: Night Forest; Sanctuary | <img src="media/characters/monkey.png" alt="Monkey character concept sheet with front, side and back views" width="360"><br>An agile explorer who reaches elevated routes and operates mechanisms from otherwise inaccessible places.<br><br>**Abilities** — Vine-wall climbing, rope climbing and swinging on authored traversal routes.<br><br>**Where to play** — Level 1: Night Forest; Sanctuary |
+
+| Beaver | Otter |
+| --- | --- |
+| A resourceful builder who reshapes the environment to help the team move forward.<br><br>**Abilities** — Collects wood, builds and reclaims dam pieces, changes water levels and affects the raft.<br><br>**Where to play** — Sanctuary; Level 2: Riverside (In progress) | <img src="media/characters/otter.png" alt="Otter character concept sheet with front, side and back views" width="360"><br>A water-loving explorer who brings mobility to flooded environments.<br><br>**Abilities** — Swimming, diving and surfacing in configured water; inspired by aquatic adaptations.<br><br>**Where to play** — Sanctuary; appears as a rescue character in Level 1; Level 2: Riverside (In progress) |
+
+| Elephant | Rabbit |
+| --- | --- |
+| <img src="media/characters/elephant.png" alt="Elephant character concept sheet with front, side and back views" width="360"><br>A powerful teammate who can overcome obstacles that smaller animals cannot move.<br><br>**Abilities** — Heavy interactions and contextual Strike, including the mine barricade. Earlier heavy-block gap courses are prototypes.<br><br>**Where to play** — Sanctuary; Level 3: Human Habitat (In progress) | <img src="media/characters/rabbit.png" alt="Rabbit character concept sheet with front, side and back views" width="360"><br>A small, nimble explorer who can reach places larger animals cannot enter.<br><br>**Abilities** — Double jump (a stylized interpretation of agility) and a smaller collision profile for low passages, including the mine entrance opening.<br><br>**Where to play** — Sanctuary; Level 3: Human Habitat (In progress) |
 
 The intended chapter pairings explore three forms of cooperation: **information and traversal** (Fox and Monkey), **environmental construction and aquatic movement** (Beaver and Otter), and **strength and agility** (Elephant and Rabbit). The latter two pairings are part of the broader design vision; their abilities are currently available in the Sanctuary, not complete story chapters.
 
-*Individual character renders coming soon.*
-
-<!-- FOX_CHARACTER_RENDER: docs/images/characters/fox.png; alt: Fox character render. -->
-<!-- MONKEY_CHARACTER_RENDER: docs/images/characters/monkey.png; alt: Monkey character render. -->
-<!-- BEAVER_CHARACTER_RENDER: docs/images/characters/beaver.png; alt: Beaver character render. -->
-<!-- OTTER_CHARACTER_RENDER: docs/images/characters/otter.png; alt: Otter character render. -->
-<!-- ELEPHANT_CHARACTER_RENDER: docs/images/characters/elephant.png; alt: Elephant character render. -->
-<!-- RABBIT_CHARACTER_RENDER: docs/images/characters/rabbit.png; alt: Rabbit character render. -->
+*Beaver’s concept illustration is pending.*
+<!-- BEAVER_CHARACTER_RENDER: docs/images/characters/beaver.png -->
 
 ## Gameplay Showcase
 
-| Scene or mechanic | Planned capture |
+<p align="center"><img src="media/gameplay/gameplay.gif" alt="Stacked split-screen gameplay showing Fox and Monkey in Night Forest" width="640"></p>
+
+*Two local player views show the same Night Forest area from different perspectives.*
+
+### Asymmetric Gameplay & Night Vision
+
+| Fox’s Perspective | Monkey’s Perspective |
 | --- | --- |
-| Night Forest | Main gameplay screenshot and the forest route beside the river |
-| Cooperative puzzle | Both players coordinating crates on the seesaw or the pressure-plate bridge |
-| Multiplayer | Host and guest views from the same online session |
-| Fox night vision and Fox Signal | Matched camera views at night and a short clip of a mark appearing for both players |
-| Monkey traversal | Vine climbing or a rope transfer |
-| Animal Sanctuary | Hub overview and Beaver's dam with Otter in the changing water |
+| <img src="media/gameplay/fox-view.gif" alt="Fox’s gameplay view shows rocks, trees and paths farther into the Night Forest" width="420"> | <img src="media/gameplay/monkey-view.gif" alt="Monkey’s gameplay view shows nearby ground and lantern-lit areas against darker surroundings" width="420"> |
+| Fox can see more of the route and call out landmarks. | Monkey relies on nearby visibility and lanterns, and can reach climbing routes Fox cannot. |
 
-*Gameplay captures coming soon.*
+The camera-specific visibility system gives each player different information. Sharing landmarks and coordinating routes lets Fox’s wider view complement Monkey’s traversal. This makes communication part of the [human-centred design](#game-design--human-centred-design). [Visibility implementation](source-examples/Rendering/Animal-Visibility/README.md)
 
-<!-- MAIN_GAMEPLAY_SCREENSHOT: docs/images/gameplay/night-forest.jpg; alt: Fox and Monkey on the Night Forest trail. -->
-<!-- COOP_PUZZLE_SCREENSHOT: docs/images/gameplay/cooperative-seesaw.jpg; alt: Players using crates and the seesaw together. -->
-<!-- MULTIPLAYER_SCREENSHOT: docs/images/gameplay/online-coop.jpg; alt: Host and guest views during the same online session. -->
-<!-- NIGHT_VISION_SCREENSHOT: docs/images/gameplay/night-vision.jpg; alt: Matched views showing Fox and Monkey's different visibility. -->
-<!-- FOX_SIGNAL_GIF: docs/gifs/fox-signal.gif; alt: Fox confirms a mark that appears for both players. -->
-<!-- MONKEY_TRAVERSAL_GIF: docs/gifs/monkey-traversal.gif; alt: Monkey climbs or transfers between ropes. -->
-<!-- SANCTUARY_SCREENSHOT: docs/images/gameplay/sanctuary.jpg; alt: Animals and paths in the Sanctuary hub. -->
-<!-- ANIMAL_ABILITY_SCREENSHOT: docs/images/gameplay/dam-and-water.jpg; alt: Beaver's dam changes water access for Otter. -->
-<!-- ENVIRONMENT_SCREENSHOT: docs/images/gameplay/river-route.jpg; alt: River, cliffs and route through Night Forest. -->
+<!-- COOP_PUZZLE_SCREENSHOT: docs/images/gameplay/cooperative-seesaw.jpg -->
+<!-- MULTIPLAYER_SCREENSHOT: docs/images/gameplay/online-coop.jpg -->
+<!-- FOX_SIGNAL_GIF: docs/gifs/fox-signal.gif -->
+<!-- MONKEY_TRAVERSAL_GIF: docs/gifs/monkey-traversal.gif -->
+<!-- ANIMAL_ABILITY_SCREENSHOT: docs/images/gameplay/dam-and-water.jpg -->
+
+## World & Environment
+
+### Night Forest
+
+| From the trail | Looking over the river |
+| --- | --- |
+| <img src="media/environments/night-forest-1.png" alt="Fox and Monkey overlook a dark woodland route dotted with lanterns" width="420"> | <img src="media/environments/night-forest-2.png" alt="Night Forest river winding between forest, rocks and lit paths" width="420"> |
+
+*Night Forest gameplay screenshots. Pools of light mark parts of the route through the wooded river valley.*
+
+### Sanctuary Hub
+
+<p align="center"><img src="media/environments/sanctuary.png" alt="In-game view of the Animal Sanctuary showing the sheltered refuge and animals" width="850"></p>
+
+*The Sanctuary is a refuge where players regroup, exchange animals and experiment with their abilities.*
 
 ## Game Design & Human-Centred Design
 
