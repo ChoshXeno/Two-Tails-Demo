@@ -1,0 +1,15 @@
+# Keep player packages and workstation files out of source control
+*.zip
+*.exe
+*.apk
+*.aab
+*.dll
+*.pdb
+*.keystore
+*.jks
+.env*
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
