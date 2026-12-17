@@ -299,7 +299,5 @@ Recorded checks include local menu-to-Level 1 and staged completion-to-Sanctuary
 
 ## Credits & Acknowledgements
 
-- **Chosh** led the project concept, game and level design, Unity development, systems and asset integration, and project playtesting.
-- **TAR UMT** provided the academic context for the Final Year Project.
+- **Tan Yew Shen (Me)** led the project concept, game and level design, Unity development, systems and asset integration, and project playtesting.
 - **Art and audio** include imported environment assets, models, animations, fonts and audio, as well as Meshy-assisted assets prepared and integrated with Blender and Unity. Third-party assets retain their applicable terms. Asset-by-asset credits and redistribution permissions are pending review. See [third-party notices](THIRD_PARTY_NOTICES.md).
-- **Tools and assistance** include the Unity packages listed above and ChatGPT/Codex assistance with implementation, Unity authoring, documentation and checks under the developer's direction.
