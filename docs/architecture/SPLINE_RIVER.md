@@ -1,6 +1,6 @@
 # Spline River
 
-The tool lets designers adjust a river to match level geometry without re-exporting a static surface mesh whenever the route changes. The [C# component](../../source-examples/Environment-Tools/Spline-River/SplineRiver.cs) generates the surface. Unity Splines supplies the knot data, Bezier curves and position evaluation. Unity Mesh recalculates normals, tangents and bounds from the generated data.
+This is a custom, reusable tool that lets designers adjust a river to match level geometry without re-exporting a static surface mesh whenever the route changes. The [C# component](../../source-examples/Environment-Tools/Spline-River/SplineRiver.cs) generates the surface. Unity Splines supplies the knot data, Bezier curves and position evaluation. Unity Mesh recalculates normals, tangents and bounds from the generated data.
 
 ```mermaid
 flowchart LR
