@@ -9,7 +9,7 @@ Completed assets live under **media/**. Pending captures retain their proposed p
 | DEMO_THUMBNAIL | https://i.ytimg.com/vi/tZt4ZbduH2c/maxresdefault.jpg | Video / thumbnail | Supplied media | Gameplay Demo | High | Included |
 | FOX_CHARACTER_RENDER | media/characters/fox.png | Original PNG | Supplied media | Meet the Animals | Medium | Included |
 | MONKEY_CHARACTER_RENDER | media/characters/monkey.png | Original PNG | Supplied media | Meet the Animals | Medium | Included |
-| BEAVER_CHARACTER_RENDER | docs/images/characters/beaver.png | PNG, 640 × 640 | Beaver in the same framing | Meet the Animals | Medium | Pending |
+| BEAVER_CHARACTER_RENDER | media/characters/beaver.png | Original PNG | Beaver in the same framing | Meet the Animals | Medium | Included |
 | OTTER_CHARACTER_RENDER | media/characters/otter.png | Original PNG | Supplied media | Meet the Animals | Medium | Included |
 | ELEPHANT_CHARACTER_RENDER | media/characters/elephant.png | Original PNG | Supplied media | Meet the Animals | Medium | Included |
 | RABBIT_CHARACTER_RENDER | media/characters/rabbit.png | Original PNG | Supplied media | Meet the Animals | Medium | Included |
@@ -26,9 +26,9 @@ Completed assets live under **media/**. Pending captures retain their proposed p
 | GITHUB_RELEASE_URL | Approved GitHub Release URL | Link | Release summary and assets | Download & Play | Medium | Live |
 | WINDOWS_DOWNLOAD_URL | Approved Windows x64 ZIP link | Link | Complete launchable Windows package | Download & Play | Medium | Live |
 | ANDROID_DOWNLOAD_URL | Approved Android APK link | Link | Signed and hardware-tested package | Download & Play | Medium | Pending |
-| SPLINE_RIVER_EDITOR_SCREENSHOT | docs/images/gameplay/spline-river-editor.jpg | JPG, 1600 x 900 | Knots and width controls | Engineering Highlights | Medium | Pending |
-| SPLINE_RIVER_GAMEPLAY_SCREENSHOT | docs/images/gameplay/spline-river-gameplay.jpg | JPG, 1600 x 900 | Finished river in the level | Engineering Highlights | Medium | Pending |
-| SPLINE_RIVER_WIREFRAME | docs/images/gameplay/spline-river-wireframe.jpg | JPG, 1600 x 900 | Strip topology and bends | Engineering Highlights | Medium | Pending |
+| SPLINE_RIVER_EDITOR_SCREENSHOT | media/environments/spline-river-control-points.png and media/environments/spline-river-output.png | Original PNG | Knots and width controls | Engineering Highlights | Medium | Included |
+| SPLINE_RIVER_GAMEPLAY_SCREENSHOT | media/environments/spline-river-in-game-1.png and media/environments/spline-river-in-game-2.png | Original PNG | Finished river in the level | Engineering Highlights | Medium | Included |
+| SPLINE_RIVER_WIREFRAME | media/environments/spline-river-generated-mesh.png | Original PNG | Strip topology and bends | Engineering Highlights | Medium | Included |
 | SPLINE_RIVER_GENERATION_GIF | docs/gifs/spline-river-generation.gif | GIF, 960 x 540 | Move a knot and regenerate mesh | Engineering Highlights | Medium | Pending |
 | SPLINE_RIVER_TECHNICAL_DIAGRAM | docs/architecture/spline-river-diagram.png | PNG, 1600 x 900 | Optional standalone diagram; Mermaid already present | Engineering Highlights | Medium | Pending |
 

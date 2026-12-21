@@ -19,8 +19,11 @@ The private Editor tooling debounces preview regeneration and can bake a mesh as
 
 Earlier Unity checks exercised rebuild, knot movement, multi-spline strips, Undo, bake/reopen and separate mesh copies for duplicates. The retained demo bake loaded in Play Mode. These checks did not establish final mobile performance or complete two-camera rendering acceptance. The shader, vendor-derived normal textures, materials and Editor tooling are omitted from this source example.
 
-<!-- SPLINE_RIVER_EDITOR_SCREENSHOT: docs/images/gameplay/spline-river-editor.jpg -->
-<!-- SPLINE_RIVER_GAMEPLAY_SCREENSHOT: docs/images/gameplay/spline-river-gameplay.jpg -->
-<!-- SPLINE_RIVER_WIREFRAME: docs/images/gameplay/spline-river-wireframe.jpg -->
+| <img src="../../media/environments/spline-river-control-points.png" alt="Spline River control points in the Unity editor" width="280"> | <img src="../../media/environments/spline-river-generated-mesh.png" alt="Generated Spline River mesh in the Unity editor" width="280"> | <img src="../../media/environments/spline-river-output.png" alt="Rendered Spline River output in Unity" width="280"> |
+| --- | --- | --- |
+
+| <img src="../../media/environments/spline-river-in-game-1.png" alt="Spline River in Night Forest gameplay view 1" width="420"> | <img src="../../media/environments/spline-river-in-game-2.png" alt="Spline River in Night Forest gameplay view 2" width="420"> |
+| --- | --- |
+
 <!-- SPLINE_RIVER_GENERATION_GIF: docs/gifs/spline-river-generation.gif -->
 <!-- SPLINE_RIVER_TECHNICAL_DIAGRAM: docs/architecture/spline-river-diagram.png -->

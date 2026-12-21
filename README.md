@@ -77,16 +77,13 @@ Every animal contributes a different strength to the team. Abilities draw on rec
 
 | Beaver | Otter |
 | --- | --- |
-| A resourceful builder who reshapes the environment to help the team move forward.<br><br>**Abilities** - Collects wood, builds and reclaims dam pieces, changes water levels and affects the raft.<br><br>**Where to play** - Sanctuary; Level 2: Riverside (In progress) | <img src="media/characters/otter.png" alt="Otter character concept sheet with front, side and back views" width="360"><br>A water-loving explorer who brings mobility to flooded environments.<br><br>**Abilities** - Swimming, diving and surfacing in configured water; inspired by aquatic adaptations.<br><br>**Where to play** - Sanctuary; appears as a rescue character in Level 1; Level 2: Riverside (In progress) |
+| <img src="media/characters/beaver.png" alt="Beaver character concept sheet with front, side and back views" width="360"><br>A resourceful builder who reshapes the environment to help the team move forward.<br><br>**Abilities** - Collects wood, builds and reclaims dam pieces, changes water levels and affects the raft.<br><br>**Where to play** - Sanctuary; Level 2: Riverside (In progress) | <img src="media/characters/otter.png" alt="Otter character concept sheet with front, side and back views" width="360"><br>A water-loving explorer who brings mobility to flooded environments.<br><br>**Abilities** - Swimming, diving and surfacing in configured water; inspired by aquatic adaptations.<br><br>**Where to play** - Sanctuary; appears as a rescue character in Level 1; Level 2: Riverside (In progress) |
 
 | Elephant | Rabbit |
 | --- | --- |
 | <img src="media/characters/elephant.png" alt="Elephant character concept sheet with front, side and back views" width="360"><br>A powerful teammate who can overcome obstacles that smaller animals cannot move.<br><br>**Abilities** - Heavy interactions and contextual Strike, including the mine barricade. Earlier heavy-block gap courses are prototypes.<br><br>**Where to play** - Sanctuary; Level 3: Human Habitat (In progress) | <img src="media/characters/rabbit.png" alt="Rabbit character concept sheet with front, side and back views" width="360"><br>A small, nimble explorer who can reach places larger animals cannot enter.<br><br>**Abilities** - Double jump (a stylized interpretation of agility) and a smaller collision profile for low passages, including the mine entrance opening.<br><br>**Where to play** - Sanctuary; Level 3: Human Habitat (In progress) |
 
 The intended chapter pairings explore three forms of cooperation: **information and traversal** (Fox and Monkey), **environmental construction and aquatic movement** (Beaver and Otter), and **strength and agility** (Elephant and Rabbit). The latter two pairings are part of the broader design vision; their abilities are currently available in the Sanctuary, not complete story chapters.
-
-*Beaver’s concept illustration is pending.*
-<!-- BEAVER_CHARACTER_RENDER: docs/images/characters/beaver.png -->
 
 ## Gameplay Showcase
 
@@ -220,11 +217,11 @@ The technical systems below support the intended player experience: responsive c
 
 [Networking and snapshot interpolation](source-examples/Networking/README.md) · [Spline River](docs/architecture/SPLINE_RIVER.md) · [Fox Signal](source-examples/AnimalAbilities/Fox-Signal/README.md) · [Animal movement](source-examples/AnimalAbilities/Movement/README.md) · [Character-specific visibility](source-examples/Rendering/Animal-Visibility/README.md) · [Seesaw](source-examples/PuzzleSystems/Seesaw/README.md) · [Beaver dam](source-examples/PuzzleSystems/Dam/README.md)
 
-<!-- SPLINE_RIVER_EDITOR_SCREENSHOT: docs/images/gameplay/spline-river-editor.jpg -->
+| <img src="media/environments/spline-river-control-points.png" alt="Spline River control points in the Unity editor" width="280"> | <img src="media/environments/spline-river-generated-mesh.png" alt="Generated Spline River mesh in the Unity editor" width="280"> | <img src="media/environments/spline-river-output.png" alt="Rendered Spline River output in Unity" width="280"> |
+| --- | --- | --- |
 
-<!-- SPLINE_RIVER_GAMEPLAY_SCREENSHOT: docs/images/gameplay/spline-river-gameplay.jpg -->
-
-<!-- SPLINE_RIVER_WIREFRAME: docs/images/gameplay/spline-river-wireframe.jpg -->
+| <img src="media/environments/spline-river-in-game-1.png" alt="Spline River in Night Forest gameplay view 1" width="420"> | <img src="media/environments/spline-river-in-game-2.png" alt="Spline River in Night Forest gameplay view 2" width="420"> |
+| --- | --- |
 
 <!-- SPLINE_RIVER_GENERATION_GIF: docs/gifs/spline-river-generation.gif -->
 
