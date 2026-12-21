@@ -21,9 +21,11 @@ Earlier Unity checks exercised rebuild, knot movement, multi-spline strips, Undo
 
 | <img src="../../media/environments/spline-river-control-points.png" alt="Spline River control points in the Unity editor" width="280"> | <img src="../../media/environments/spline-river-generated-mesh.png" alt="Generated Spline River mesh in the Unity editor" width="280"> | <img src="../../media/environments/spline-river-output.png" alt="Rendered Spline River output in Unity" width="280"> |
 | --- | --- | --- |
+| River path and surface outline | Spline knots and generated river mesh | Rendered water surface in the Unity editor |
 
 | <img src="../../media/environments/spline-river-in-game-1.png" alt="Spline River in Night Forest gameplay view 1" width="420"> | <img src="../../media/environments/spline-river-in-game-2.png" alt="Spline River in Night Forest gameplay view 2" width="420"> |
 | --- | --- |
+| Stepping-stone river crossing in Night Forest | Winding river integrated into the forest level |
 
 <!-- SPLINE_RIVER_GENERATION_GIF: docs/gifs/spline-river-generation.gif -->
 <!-- SPLINE_RIVER_TECHNICAL_DIAGRAM: docs/architecture/spline-river-diagram.png -->
