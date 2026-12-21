@@ -19,8 +19,6 @@ The private Editor tooling debounces preview regeneration and can bake a mesh as
 
 Earlier Unity checks exercised rebuild, knot movement, multi-spline strips, Undo, bake/reopen and separate mesh copies for duplicates. The retained demo bake loaded in Play Mode. These checks did not establish final mobile performance or complete two-camera rendering acceptance. The shader, vendor-derived normal textures, materials and Editor tooling are omitted from this source example.
 
-*River tooling captures and a standalone technical diagram are pending.*
-
 <!-- SPLINE_RIVER_EDITOR_SCREENSHOT: docs/images/gameplay/spline-river-editor.jpg -->
 <!-- SPLINE_RIVER_GAMEPLAY_SCREENSHOT: docs/images/gameplay/spline-river-gameplay.jpg -->
 <!-- SPLINE_RIVER_WIREFRAME: docs/images/gameplay/spline-river-wireframe.jpg -->
