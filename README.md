@@ -22,11 +22,10 @@ This portfolio presents the game's architecture and selected source examples. Th
 ## Download & Play
 
 **[Download Alpha 1.1 for Windows x64](https://github.com/ChoshXeno/Two-Tails-Demo/releases/download/v1.1.0-alpha/TwoTailsAlpha1.1.zip)** (306 MiB). See the [release notes](https://github.com/ChoshXeno/Two-Tails-Demo/releases/tag/v1.1.0-alpha) and [player guide](docs/PLAYER_GUIDE.md) for extraction, controls, and multiplayer setup.
-The Alpha 1.1 ZIP passed an integrity check and a Windows startup smoke test. Full progression, independent online co-op and Android device testing remain unverified.
 
 *Android download pending build and device validation.*
 
-<!-- ANDROID_DOWNLOAD_URL: Link the approved APK if available. -->
+<!-- ANDROID_DOWNLOAD_URL:　HERE -->
 
 ## Gameplay Demo
 
@@ -38,7 +37,7 @@ The Alpha 1.1 ZIP passed an integrity check and a Windows startup smoke test. Fu
 
 ## About the Game
 
-When a flood separates a group of animal friends, two unlikely heroes set out to find them. Together, they cross broken paths, navigate dark forests and flooded terrain, and help stranded wildlife find safety.
+When a flood separates a group of animal friends, Fox and Monkey set out to find them. Together, they cross broken paths, navigate dark forests and flooded terrain, and help stranded wildlife find safety.
 
 Two Tails is a 3D cooperative puzzle adventure built around **communication, companionship and complementary abilities**. Rather than asking two players to perform identical tasks, it gives each animal a different way to perceive and interact with the world. Progress depends on understanding what a partner can do, sharing information and finding solutions together.
 
@@ -46,14 +45,14 @@ Developed as a Final Year Project for the **Bachelor of Computer Science (Intera
 
 The adventure is intentionally non-combat: obstacles are overcome through exploration, environmental interaction and teamwork rather than fighting enemies. Its educational goal is to encourage curiosity about animal adaptations and environmental conservation without interrupting the adventure with lengthy lessons.
 
-The current alpha focuses on Night Forest and the Animal Sanctuary, forming the foundation for a larger wildlife rescue adventure.
+The current alpha focuses on Night Forest and the Animal Sanctuary, as the foundation for a larger wildlife rescue adventure.
 
 ## Core Features
 
-- **Asymmetric cooperative gameplay.** Two players use complementary animal abilities, share information and take different routes to solve a common problem. Neither role is intended to be merely a follower.
+- **Asymmetric cooperative gameplay.** Two players use complementary animal abilities, share information, and take different routes to solve a common problem. Neither role is intended to be merely a follower.
 - **Animal-specific perspectives.** Fox sees farther in darkness while Monkey relies on nearby visibility and environmental light. Fox Signal lets Fox highlight registered objects for their partner, supporting communication beyond verbal directions.
 - **Six playable animals.** Fox, Monkey, Beaver, Otter, Elephant and Rabbit each offer a distinct way to interact with the environment. Fox and Monkey lead the current story chapter; all six are playable in the Sanctuary.
-- **Environmental and physics-based puzzles.** Coordinate weighted crates, seesaws, pressure plates, moving platforms, climbing routes and changing water levels. The environment itself becomes part of the puzzle.
+- **Environmental and physics-based puzzles.** Coordinate weighted crates, seesaws, pressure plates, moving platforms, climbing routes, and changing water levels. The environment itself becomes part of the puzzle.
 - **Wildlife rescue and story-driven progression.** Explore the aftermath of a flood, encounter stranded animals and reunite at shared checkpoints. Level 1 includes an Otter rescue and a two-player finish leading to the Sanctuary. Rescuing the remaining friends across later chapters (In progress).
 - **Animal Sanctuary.** A shared refuge where players can exchange animals and explore ability-dependent interactions involving a dam, raft, drawbridge and mine entrance. Expanded collectible displays and hub activities (In progress).
 - **Local and online co-op.** Play side by side using split-screen cameras or create a private online room with an invitation code. Final cross-network acceptance remains pending.
@@ -74,15 +73,15 @@ Every animal contributes a different strength to the team. Abilities draw on rec
 
 | Fox | Monkey |
 | --- | --- |
-| <img src="media/characters/fox.png" alt="Fox character concept sheet with front, side and back views" width="360"><br>The team's guide, able to reveal paths and landmarks that others cannot easily see.<br><br>**Abilities** — Night vision and Fox Signal in Level 1; shares spatial information with a partner. Inspired by the fox’s sensory adaptations.<br><br>**Where to play** — Level 1: Night Forest; Sanctuary | <img src="media/characters/monkey.png" alt="Monkey character concept sheet with front, side and back views" width="360"><br>An agile explorer who reaches elevated routes and operates mechanisms from otherwise inaccessible places.<br><br>**Abilities** — Vine-wall climbing, rope climbing and swinging on authored traversal routes.<br><br>**Where to play** — Level 1: Night Forest; Sanctuary |
+| <img src="media/characters/fox.png" alt="Fox character concept sheet with front, side and back views" width="360"><br>The team's guide, able to reveal paths and landmarks that others cannot easily see.<br><br>**Abilities** - Night vision and Fox Signal in Level 1; shares spatial information with a partner. Inspired by the fox’s sensory adaptations.<br><br>**Where to play** - Level 1: Night Forest; Sanctuary | <img src="media/characters/monkey.png" alt="Monkey character concept sheet with front, side and back views" width="360"><br>An agile explorer who reaches elevated routes and operates mechanisms from otherwise inaccessible places.<br><br>**Abilities** - Vine-wall climbing, rope climbing and swinging on authored traversal routes.<br><br>**Where to play** - Level 1: Night Forest; Sanctuary |
 
 | Beaver | Otter |
 | --- | --- |
-| A resourceful builder who reshapes the environment to help the team move forward.<br><br>**Abilities** — Collects wood, builds and reclaims dam pieces, changes water levels and affects the raft.<br><br>**Where to play** — Sanctuary; Level 2: Riverside (In progress) | <img src="media/characters/otter.png" alt="Otter character concept sheet with front, side and back views" width="360"><br>A water-loving explorer who brings mobility to flooded environments.<br><br>**Abilities** — Swimming, diving and surfacing in configured water; inspired by aquatic adaptations.<br><br>**Where to play** — Sanctuary; appears as a rescue character in Level 1; Level 2: Riverside (In progress) |
+| A resourceful builder who reshapes the environment to help the team move forward.<br><br>**Abilities** - Collects wood, builds and reclaims dam pieces, changes water levels and affects the raft.<br><br>**Where to play** - Sanctuary; Level 2: Riverside (In progress) | <img src="media/characters/otter.png" alt="Otter character concept sheet with front, side and back views" width="360"><br>A water-loving explorer who brings mobility to flooded environments.<br><br>**Abilities** - Swimming, diving and surfacing in configured water; inspired by aquatic adaptations.<br><br>**Where to play** - Sanctuary; appears as a rescue character in Level 1; Level 2: Riverside (In progress) |
 
 | Elephant | Rabbit |
 | --- | --- |
-| <img src="media/characters/elephant.png" alt="Elephant character concept sheet with front, side and back views" width="360"><br>A powerful teammate who can overcome obstacles that smaller animals cannot move.<br><br>**Abilities** — Heavy interactions and contextual Strike, including the mine barricade. Earlier heavy-block gap courses are prototypes.<br><br>**Where to play** — Sanctuary; Level 3: Human Habitat (In progress) | <img src="media/characters/rabbit.png" alt="Rabbit character concept sheet with front, side and back views" width="360"><br>A small, nimble explorer who can reach places larger animals cannot enter.<br><br>**Abilities** — Double jump (a stylized interpretation of agility) and a smaller collision profile for low passages, including the mine entrance opening.<br><br>**Where to play** — Sanctuary; Level 3: Human Habitat (In progress) |
+| <img src="media/characters/elephant.png" alt="Elephant character concept sheet with front, side and back views" width="360"><br>A powerful teammate who can overcome obstacles that smaller animals cannot move.<br><br>**Abilities** - Heavy interactions and contextual Strike, including the mine barricade. Earlier heavy-block gap courses are prototypes.<br><br>**Where to play** - Sanctuary; Level 3: Human Habitat (In progress) | <img src="media/characters/rabbit.png" alt="Rabbit character concept sheet with front, side and back views" width="360"><br>A small, nimble explorer who can reach places larger animals cannot enter.<br><br>**Abilities** - Double jump (a stylized interpretation of agility) and a smaller collision profile for low passages, including the mine entrance opening.<br><br>**Where to play** - Sanctuary; Level 3: Human Habitat (In progress) |
 
 The intended chapter pairings explore three forms of cooperation: **information and traversal** (Fox and Monkey), **environmental construction and aquatic movement** (Beaver and Otter), and **strength and agility** (Elephant and Rabbit). The latter two pairings are part of the broader design vision; their abilities are currently available in the Sanctuary, not complete story chapters.
 
@@ -130,11 +129,11 @@ The camera-specific visibility system gives each player different information. S
 
 **Design question:** How can a non-combat cooperative adventure help people with different gaming experience communicate, solve problems together and learn about wildlife through play?
 
-Two Tails was designed for friends, couples, parent-child pairs and casual puzzle players, with teenagers and young adults as the primary audience. The design treats cooperation as a social experience rather than simply a multiplayer feature. The academic requirements analysis combines literature review, analysis of existing games and a questionnaire of potential players.
+Two Tails was designed for friends, couples, parent-child pairs and casual puzzle players, with teenagers and young adults as the primary audience. The design treats cooperation as a social experience rather than simply a multiplayer feature. The academic requirements analysis combines a literature review, analysis of existing games, and a questionnaire of potential players.
 
 ### User research & design decisions
 
-The Project I questionnaire collected **16 responses**. Mobile was the most commonly used gaming platform, and respondents included both daily players and people who rarely or never play games.
+We have conducted a quick questionnaire session and collected **16 responses**. Mobile was the most commonly used gaming platform, and respondents included both daily players and people who rarely or never play games.
 
 | Research finding | Design response |
 | --- | --- |
@@ -144,8 +143,6 @@ The Project I questionnaire collected **16 responses**. Mobile was the most comm
 | 15 of 16 wanted an animal-based game that teaches wildlife and nature. | Integrate animal adaptations and environmental storytelling; extend learning through a Knowledge Journal and collectibles (In progress). |
 | 11 of 16 rated enjoyment of learning through games 4 or 5 out of 5. | Keep educational content brief, contextual and secondary to enjoyable gameplay. |
 | 6 of 16 played daily; 5 rarely or never played. | Use simple controls, contextual actions, forgiving recovery and progressively introduced mechanics. |
-
-*Source: Two Tails Project I academic report, Chapter 3, sections 3.2.3–3.4, printed pp. 43–58. The exploratory sample is small and predominantly young and male; these findings informed requirements, but do not establish population-wide preferences or validate the final game's usability.*
 
 ### From player needs to gameplay and engineering
 
@@ -223,8 +220,6 @@ The technical systems below support the intended player experience: responsive c
 
 [Networking and snapshot interpolation](source-examples/Networking/README.md) · [Spline River](docs/architecture/SPLINE_RIVER.md) · [Fox Signal](source-examples/AnimalAbilities/Fox-Signal/README.md) · [Animal movement](source-examples/AnimalAbilities/Movement/README.md) · [Character-specific visibility](source-examples/Rendering/Animal-Visibility/README.md) · [Seesaw](source-examples/PuzzleSystems/Seesaw/README.md) · [Beaver dam](source-examples/PuzzleSystems/Dam/README.md)
 
-*River tooling captures and a standalone technical diagram are pending.*
-
 <!-- SPLINE_RIVER_EDITOR_SCREENSHOT: docs/images/gameplay/spline-river-editor.jpg -->
 
 <!-- SPLINE_RIVER_GAMEPLAY_SCREENSHOT: docs/images/gameplay/spline-river-gameplay.jpg -->
@@ -239,7 +234,7 @@ The technical systems below support the intended player experience: responsive c
 
 | Challenge | Implementation and evidence |
 | --- | --- |
-| **Movement between network updates** | Interpolating anew on each packet ties motion to arrival timing. Level 1 Online buffers timestamped poses, advances a continuous guest playback clock and resets the buffer on authoritative snaps. The code establishes the smoothing behavior. A quantified improvement and final cross-network comparison remain unverified. [Snapshot code](source-examples/Networking/README.md) |
+| **Movement between network updates** | Interpolating anew on each packet ties motion to arrival timing. Level 1 Online buffers timestamped poses, advances a continuous guest playback clock, and resets the buffer on authoritative snaps. The code establishes the smoothing behavior. A quantified improvement and final cross-network comparison remain unverified. [Snapshot code](source-examples/Networking/README.md) |
 | **Two visibility rules in one scene** | A scene-wide setting would give both cameras the same information. The night environment binds view-specific shader inputs from each camera's active animal. Prior Editor evidence includes separate Fox and Monkey views. The captured comparison used different follow-camera poses. [Night environment](source-examples/Rendering/Animal-Visibility/README.md) |
 | **Sharing a precise Fox Signal** | A local proximity preview is insufficient when each player has a different camera. Fox selects registered targets by range and pointer hit testing. The host validates the request and replicates the target ID and server-clock expiry. Two loopback Editor processes previously observed the same expiry and clearing for both host and guest Fox selections. The final Relay and touch paths still need acceptance. [Signal](source-examples/AnimalAbilities/Fox-Signal/README.md) · [Replication](source-examples/Networking/README.md) |
 | **A physical seesaw with repeatable puzzle progression** | Animals and crates apply different loads at varying distances from the pivot. The weighted hinge, bounded loading bay and support carry let players stage crates as combined loads. Editor probes observed both players reach the upper exit with two loaded crates and rejected the tested single-load bypasses. Full final-route and peer verification remain open. [Controller](source-examples/PuzzleSystems/Seesaw/README.md) · [Play Mode checks](source-examples/PuzzleSystems/Seesaw/README.md) |
